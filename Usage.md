@@ -1,6 +1,6 @@
 ## Registration
 
-Registration is required in order to use Booked Scheduler. After your account has been registered you will be able to log in and access any resources that you have permission to.
+Registration is required in order to use LibreBooking. After your account has been registered you will be able to log in and access any resources that you have permission to.
 
 To register an account, click the Register link from the login page. Alternatively, an administrator can create an account for you.
 ## Booking
@@ -114,7 +114,7 @@ Choosing Add to Calendar will add the event directly to Outlook, if it is instal
 
 Choosing Add to Google will open Google Calendar with a pre-populated event.
 
-It is important to note that reservation updates or deletions from Booked are not automatically reflected in external calendars.
+It is important to note that reservation updates or deletions from LibreBooking are not automatically reflected in external calendars.
 ## Subscribing to Calendars
 
 In order for new reservations to automatically show in an external calendar and for updates and deletions to be reflected, you must subscribe to a calendar.
@@ -145,9 +145,9 @@ Open Google Calendar settings. Click the Calendars tab. Click Browse interesting
 
 This requires CORS to be enabled on your server. You can add the following to your Apache htaccess file Header Set Access-Control-Allow-Origin "*"
 
-It is simple to include a view of a Booked calendar in an external website. Copy and paste the following JavaScript reference to your website, updating the src attribute to point to your URL.
+It is simple to include a view of a LibreBooking calendar in an external website. Copy and paste the following JavaScript reference to your website, updating the src attribute to point to your URL.
 
-<script async src="https://demo.bookedscheduler.com/Web/scripts/embed-calendar.js" crossorigin="anonymous"></script>
+<script async src="https://librebooking.web.site/Web/scripts/embed-calendar.js" crossorigin="anonymous"></script>
 
 Only calendars and resources that have been marked as public will be shown. If reservations are missing from a schedule or resource, it is likely that public visibility has not been turned on.
 
