@@ -152,12 +152,13 @@ It is simple to include a view of a Booked calendar in an external website. Copy
 Only calendars and resources that have been marked as public will be shown. If reservations are missing from a schedule or resource, it is likely that public visibility has not been turned on.
 
 The following query string arguments are accepted to customize the embedded view:
-Name	Possible Values	Default	Details
-type	agenda, week, month	agenda	Controls the view that is shown
-format	date, title, user, resource	date	Controls the information shown in the reservation box. Multiple options can be passed. For example, to show date and title request date,title
-d	Any digit between 1 and 30	7	Limits the number of days shown for the agenda view
-sid	Any schedule public ID	All schedules	Limits the reservations shown to a specific schedule
-rid	Any resource public ID	All resources	Limits the reservations shown to a specific resource
+|Name | Possible Values| Default | Details
+|---|---|---|---|
+|type|agenda, week, month|agenda|Controls the view that is shown|
+|format|date, title, user, resource|date|Controls the information shown in the reservation box. Multiple options can be passed. For example, to show date and title request date,title|
+|d|Any digit between 1 and 30|7|Limits the number of days shown for the agenda view|
+|sid|Any schedule public ID|All schedules|Limits the reservations shown to a specific schedule|
+|rid|Any resource public ID|All resources|Limits the reservations shown to a specific resource|
 ## Quotas
 
 Your administrator has the ability to configure quota rules based on a variety of criteria, such as total hours booked per week.
