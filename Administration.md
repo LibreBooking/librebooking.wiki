@@ -4,7 +4,7 @@ Schedules control all of the available time slots for a set of resources. This i
 
 You must have at least one schedule defined and every resource must belong to a schedule.
 
-When installing Booked, a default schedule will be created with out of the box settings. From the Schedules menu option you can view and edit attributes of the current schedules.
+When installing LibreBooking, a default schedule will be created with out of the box settings. From the Schedules menu option you can view and edit attributes of the current schedules.
 ## Standard Layouts
 
 Schedules can be displayed starting on any day of the week and for any number of days. For a schedule to display starting on the current day, set the Starts On option to Today.
@@ -78,7 +78,7 @@ view.schedules will allow unauthenticated users to browse your schedules, though
 view.reservations lets you control whether or not unauthenticated users will be able to see reservation details from the read only schedule. By default, only available and unavailable times are shown. Setting this to true will show full reservation details to unauthenticated users.
 ## Resources
 
-Resources are the reservable items in booked. Resources could be conference rooms, equipment, boats, people, or anything else you can imagine.
+Resources are the reservable items in LibreBooking. Resources could be conference rooms, equipment, boats, people, or anything else you can imagine.
 
 You can view and manage resources from the Resources menu option. Here you can change the attributes and usage configuration of a resource.
 
@@ -141,7 +141,7 @@ Resource types can be added, updated, and removed by clicking the Resource Types
 
 By default, resources can not be used in RSS or iCalendar feeds, shown on the resource tablet display, or embedded in external websites.
 
-To allow reservations for a resource to be displayed outside of Booked, enable Public Access for each resource. Once enabled, URLs for the resource tablet display, RSS feeds,  iCalendar feeds, as well as the JavaScript snippet for embedding the resource calendar in external websites will be available to copy.
+To allow reservations for a resource to be displayed outside of LibreBooking, enable Public Access for each resource. Once enabled, URLs for the resource tablet display, RSS feeds,  iCalendar feeds, as well as the JavaScript snippet for embedding the resource calendar in external websites will be available to copy.
 ## Forcing Resources to be Booked Together
 
 Resource Relationships can be used to define resources that must be booked together. To configure this, add a resource within the Must Be Booked With section. Once set, all non-administrative users will be required to book all related resources as part of a single reservation.
@@ -239,7 +239,7 @@ Users must have permission to book resources. You can grant permission directly 
 If using credits, this section is where user credit quantities can be managed.
 ## Adding Administrators
 
-It is common to have multiple administrative users within an organization. There are two ways to add additional administrators. Both require an existing administrator to add the new one. The new administrator must also already have an account in Booked.
+It is common to have multiple administrative users within an organization. There are two ways to add additional administrators. Both require an existing administrator to add the new one. The new administrator must also already have an account in LibreBooking.
 
 Option 1) Open Application Configuration, find the admin.email section, and add the other user’s email address. You can separate multiple email addresses with a space, a comma, or a semicolon.
 
@@ -268,14 +268,14 @@ Admin only attributes are only shown to users who have administrative privileges
 
 Private attributes are only shown to the reservation owner and those users who have administrative privileges over that reservation.
 
-Custom attributes are available to plugins and can be used to extend the functionality of Booked.
+Custom attributes are available to plugins and can be used to extend the functionality of LibreBooking.
 ## Reporting
 
 Reservation reports are accessible to all application, group, resource and schedule administrators under the Reports menu item.
 
 This is an easy way to view usage at a glance or over time. There is also an option to report on resource utilization.
 
-Booked comes with a set of Common Reports which can be viewed as a list of results, a chart, exported to CSV, and printed.
+LibreBooking comes with a set of Common Reports which can be viewed as a list of results, a chart, exported to CSV, and printed.
 
 In addition, ad-hoc reports can be created from the Create New Report menu item. This also allows listing, charting, exporting and printing.
 
@@ -284,13 +284,13 @@ In addition, custom reports can be saved and accessed again at a later time from
 
 Credits allow control over a person’s usage of resources and accessories.
 
-Credits must first be enabled in the Application Configuration before they can be used in Booked. This is done by setting enabled to true in the credits section.
+Credits must first be enabled in the Application Configuration before they can be used in LibreBooking. This is done by setting enabled to true in the credits section.
 
 Once enabled, administrators will have the ability to set the credit redemption rates resources in the Resources Management and Accessories Management sections.
 
 Credits can have different redemption rates for peak and off peak times of a schedule. Peak times are defined per schedule in the Schedules section.
 
-Credits can be charged based on the number of slots booked or a set amount per reservation. Booked allows reservations to be created “over” blocked slots. You can choose whether or not to charge credits for all slots in a reservation or just the available slots.
+Credits can be charged based on the number of slots booked or a set amount per reservation. LibreBooking allows reservations to be created “over” blocked slots. You can choose whether or not to charge credits for all slots in a reservation or just the available slots.
 
 If a reservation would bring a user over their credit limit, the reservation will be rejected.
 
@@ -301,18 +301,18 @@ To charge for reservation usage, users can purchase credits. This can be enabled
 
 From the Payments section of Application Management administrators are able to set the cost per credit, configure payment gateways, and view purchase transaction history.
 
-Booked supports two payment gateways: Stripe and PayPal. At least one must be enabled in order to allow purchasing credits.
+LibreBooking supports two payment gateways: Stripe and PayPal. At least one must be enabled in order to allow purchasing credits.
 
 ### Configuring Stripe
 
-Within the Payments management screen, click the Payment Gateways tab and enable Stripe. Booked integrates with Stripe using Stripe Checkout, which requires use of the Stripe API. First create a Stripe account if you do not already have one. On the Stripe API screen, copy your Stripe API keys into the Booked Stripe gateway settings and save the payment gateway configuration. Use the test API keys if you want to simulate purchasing credits. Use the live API keys to charge users and collect payments.
+Within the Payments management screen, click the Payment Gateways tab and enable Stripe. LibreBooking integrates with Stripe using Stripe Checkout, which requires use of the Stripe API. First create a Stripe account if you do not already have one. On the Stripe API screen, copy your Stripe API keys into the LibreBooking Stripe gateway settings and save the payment gateway configuration. Use the test API keys if you want to simulate purchasing credits. Use the live API keys to charge users and collect payments.
 
 ### Configuring PayPal
 
-Within the Payments management screen, click the Payment Gateways tab and enable PayPal. Booked integrates with PayPal using Express Checkout, which requires use of the PayPal API. First create a PayPal account if you do not already have one and navigate to PayPal Developer In the REST API apps section, create a new app. In the App details section you will have access to both Sandbox and Live API credentials. Copy your PayPal app credentials into the Booked PayPal gateway settings and save the payment configuration. Use the Sandbox credentials if you want to simulate purchasing credits. Use the Live credentials to charge users and collect payments.
+Within the Payments management screen, click the Payment Gateways tab and enable PayPal. LibreBooking integrates with PayPal using Express Checkout, which requires use of the PayPal API. First create a PayPal account if you do not already have one and navigate to PayPal Developer In the REST API apps section, create a new app. In the App details section you will have access to both Sandbox and Live API credentials. Copy your PayPal app credentials into the LibreBooking PayPal gateway settings and save the payment configuration. Use the Sandbox credentials if you want to simulate purchasing credits. Use the Live credentials to charge users and collect payments.
 ## Reservation Tablet View
 
-Booked Scheduler provides a tablet-friendly view of a resource’s current availability.
+LibreBooking provides a tablet-friendly view of a resource’s current availability.
 
 A good use of this feature is mounting a tablet next to a resource to show real-time availability and allow on the spot reservations.
 
@@ -321,7 +321,7 @@ A resource must be set to be publicly available to use this view. To launch the 
 From here users can view the current availability, check in to their reservation, and book new reservations. 
 ## Reservation Monitor View
 
-Booked provides a monitor-friendly view of a schedule’s current availability.
+LibreBooking provides a monitor-friendly view of a schedule’s current availability.
 
 A good use of this feature is mounting a large monitor in a public area to show real-time availability of resources reservations.
 
@@ -330,13 +330,13 @@ To launch this view, open https://yourhost/Web/monitor-display.php then configur
 The privacy configuration setting for view.schedules must be set to true in Application Configuration for this functionality.
 ## Slack Integration
 
-You can begin a Booked reservation request directly from Slack. You will need to create a Slack App in your Slack workspace for this integration to work.
+You can begin a LibreBooking reservation request directly from Slack. You will need to create a Slack App in your Slack workspace for this integration to work.
 
 When creating your App, choose Slash Commands in the Add features and functionality section. Give your command a name you will remember – we recommend /book. Set the Request URL to https://yourhost/Web /integrate/slack.php and the Usage Hint to resource-name
 
 You can then use /book resource-name from Slack to begin a reservation request, substituting resource-name for an actual resource. Providing no resource-name will being a standard booking.
 ## Terms of Service
 
-It is common to require users to agree to terms of service before a reservation can be made. Booked supplies two options  for this – showing terms upon registration or before each reservation.
+It is common to require users to agree to terms of service before a reservation can be made. LibreBooking supplies two options  for this – showing terms upon registration or before each reservation.
 
 Terms of service can be set from Application Management > Reservations, then choosing the Terms of Service option from the menu on the top right. You can upload terms as plain text, a pdf document, or as an external link.
